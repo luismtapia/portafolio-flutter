@@ -1,0 +1,68 @@
+import 'package:portafolio/models/project_model.dart';
+
+final List<Project> projects = [
+  Project(
+    title: 'Analyzer-text',
+    categoria: 'javascript',
+    description: 'Paquete npm funcional y modular en JavaScript para extraer métricas clave de cualquier texto.',
+    repoUrl: 'https://github.com/luismtapia/analyzer-text',
+    pageUrl: 'https://www.npmjs.com/package/analyzer-text',
+    imageUrl: 'https://via.placeholder.com/300x200',
+  ),
+  Project(
+    title: 'Podo-Step',
+    categoria: 'html & css',
+    description: 'Página web para clientes de clínicas podológicas.',
+    repoUrl: 'https://github.com/luismtapia/podo-step',
+    pageUrl: 'https://luismtapia.github.io/podo-step/',
+    imageUrl: 'https://via.placeholder.com/300x200',
+  ),
+  Project(
+    title: 'PodoStock',
+    categoria: 'flutter',
+    description: 'Plataforma modular para clínicas y profesionales de la salud. Incluye login con OAuth (Google/Facebook), splash screen animado, persistencia de sesión y diseño UI/UX centrado en confianza y profesionalismo para controlar inventario con lectura de código de barras para obtener los datos del producto.',
+    repoUrl: 'https://github.com/luismtapia/analyzer-text',
+    pageUrl: 'https://podo-step.vercel.app/',
+    imageUrl: 'https://via.placeholder.com/300x200',
+  ),
+  Project(
+    title: 'Medical',
+    categoria: 'flutter',
+    description: 'Aplicación realizada en flutter para ayudar a enfermera a hacer el calculo de goteo de medicamento, asi como la conversión de dosis preescripta vs aplicada.',
+    repoUrl: 'https://github.com/luismtapia/medical',
+    pageUrl: 'https://www.npmjs.com/descargar/apk',
+    imageUrl: 'https://via.placeholder.com/300x200',
+  ),
+  Project(
+    title: 'Simulación de procesos',
+    categoria: 'java',
+    description: 'Sistemas operativos',
+    repoUrl: 'https://github.com/luismtapia/proyectos-java',
+    imageUrl: 'https://via.placeholder.com/300x200',
+    pageUrl: 'https://www.npmjs.com/package/analyzer-text',
+  ),
+  Project(
+    title: 'Chat Lynce Space',
+    categoria: 'html & css',
+    description: 'Chat de proyecto escolar realizado en php, html y css',
+    repoUrl: 'https://github.com/luismtapia/analyzer-text',
+    imageUrl: 'https://via.placeholder.com/300x200',
+    pageUrl: 'https://www.npmjs.com/package/analyzer-text',
+  ),
+  Project(
+    title: 'ArtLine',
+    categoria: 'react',
+    description: 'Solución modular para clínicas podológicas',
+    repoUrl: 'https://github.com/luismtapia/podostep',
+    imageUrl: 'https://via.placeholder.com/300x200',
+    pageUrl: 'https://www.npmjs.com/package/analyzer-text',
+  ),
+  Project(
+    title: 'Adoptapet',
+    categoria: 'javascript',
+    description: 'Servidor en node.js para conectar con moongose en base de datos no relacional paara el manejo de mascotas. fue un proyecto de Bedu',
+    repoUrl: 'https://github.com/luismtapia/adoptapet',
+    imageUrl: 'https://via.placeholder.com/300x200',
+    pageUrl: 'https://www.npmjs.com/package/analyzer-text',
+  ),
+];
